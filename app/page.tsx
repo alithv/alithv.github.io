@@ -60,7 +60,7 @@ export default function Home() {
         <div className="hero-copy">
           <p className="eyebrow">Software engineer / Italy</p>
           <h1>
-            Systems that make
+            Design the systems that make
             <br />
             <em>complex data</em> useful.
           </h1>
