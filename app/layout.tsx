@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ali Tahvildari | Software Engineer",
   description:
-    "Software engineer building data-intensive web applications and real-time monitoring services.",
+    "Ali Tahvildari is a software engineer based in Italy who builds data-intensive web applications and real-time monitoring services for industrial IoT.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

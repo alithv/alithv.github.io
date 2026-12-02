@@ -348,6 +348,9 @@ h2 em {
   border-radius: 50%;
   background: var(--orange);
 }
+.experience-item p + p {
+  margin-top: 12px;
+}
 .tag-row {
   display: flex;
   flex-wrap: wrap;
@@ -458,8 +461,11 @@ h2 em {
     monospace;
   line-height: 1.6;
 }
-.education-copy p span {
-  float: right;
+.degree-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
 }
 .thesis {
   margin: 30px 0 43px;
@@ -476,9 +482,20 @@ h2 em {
     monospace;
   text-transform: uppercase;
 }
-.bachelor {
+.bachelor,
+.coursework {
   border-top: 1px solid var(--line);
   padding-top: 32px;
+}
+.coursework {
+  margin-top: 32px;
+}
+.coursework ul {
+  list-style: disc;
+  padding-inline-start: 1.25rem;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
 }
 .footer {
   display: grid;

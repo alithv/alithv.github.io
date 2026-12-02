@@ -23,7 +23,7 @@ const projects = [
     title: "Information Retrieval Project",
     context: "University of Padua / CLEF 2023 LongEval",
     description:
-      "Built a Lucene-based retrieval system with custom indexing, N-grams, BM25 ranking, regex matching, NER, topic modeling, and rank fusion. Evaluated results with MAP, nDCG, and P@10.",
+      "Built an Apache Lucene retrieval system for the CLEF 2023 LongEval dataset using custom indexing, n-grams, BM25, and regex matching. Used MAP, nDCG, and P@10 to evaluate experiments with rank fusion, named entity recognition, and topic modeling.",
     tags: "Lucene / BM25 / NER",
   },
   {
@@ -65,9 +65,10 @@ export default function Home() {
             <em>complex data</em> useful.
           </h1>
           <p className="hero-intro">
-            I build data-intensive web applications and real-time monitoring
-            services for the industrial world, from device streams to the
-            interface people trust.
+            I have 2+ years of experience building data-intensive web
+            applications and real-time monitoring services for industrial IoT.
+            I work with React, Redux, and TypeScript on the frontend and Node.js,
+            and Python on the backend.
           </p>
           <div className="hero-actions">
             <a className="button button-dark" href="#work">
@@ -101,8 +102,8 @@ export default function Home() {
             <span>users served by dashboards</span>
           </div>
           <div>
-            <strong>3</strong>
-            <span>languages for thinking + building</span>
+            <strong>4</strong>
+            <span>languages spoken</span>
           </div>
           <div>
             <strong>Padua</strong>
@@ -131,12 +132,16 @@ export default function Home() {
                 Software Engineer <small>@ Logbot</small>
               </h3>
               <p>
-                Developing industrial cloud distributed systems and
-                microservices for 2,000+ gateways and real-time data streams. I
-                work across the product: monitoring dashboards in React and
-                Redux, validation services in Node.js and Strapi, Python data
-                tools, and delivery workflows with Docker, AWS, APISIX, and
-                GitLab CI/CD.
+                Developed and deployed industrial IoT applications and
+                microservices supporting 2,000+ gateways. Built real-time
+                monitoring dashboards with React, Redux, and REST APIs for
+                200+ users, and implemented schema-based validation in Node.js
+                and Strapi to protect gateway data integrity.
+              </p>
+              <p>
+                Built Python data engineering tools and analyzed IoT consumption
+                data for enterprise customers. Implemented GitLab CI/CD pipelines
+                and deployment workflows using Docker, AWS, and APISIX.
               </p>
               <div className="tag-row">
                 <span>React.js</span>
@@ -149,7 +154,6 @@ export default function Home() {
           </article>
           <article className="experience-item">
             <div className="experience-meta">
-              <span>Earlier role</span>
               <span>Ontario, Canada</span>
             </div>
             <div>
@@ -157,10 +161,12 @@ export default function Home() {
                 Fullstack Developer <small>@ Denxa</small>
               </h3>
               <p>
-                Built customer-facing web applications, analytical views,
-                reporting tools, and an admin panel. Developed Node.js, Express,
-                and JavaScript services following MVC architecture, including
-                dashboards for cryptocurrency assets and market trends.
+                Built customer-facing applications with React and Redux and
+                developed Node.js and Express services using MVC architecture.
+                Built dashboards for tracking cryptocurrency portfolios and
+                market trends, wrote algorithms to collect and analyze financial
+                data, and created reporting tools and an admin panel for managing
+                users and services.
               </p>
               <div className="tag-row">
                 <span>React.js</span>
@@ -230,8 +236,8 @@ export default function Home() {
         </div>
         <div className="education-copy">
           <h3>Master of Computer Engineering</h3>
-          <p>
-            University of Padua, Padua, Italy <span>2022 - 2025</span>
+          <p className="degree-details">
+            University of Padua, Padua, Italy <span>Sep 2022 – Dec 2025</span>
           </p>
           <p className="thesis">
             <b>Thesis</b> LLMs for Understanding and Preserving Historical
@@ -239,9 +245,18 @@ export default function Home() {
             dataset and evaluation framework for LLM benchmarking.
           </p>
           <h3 className="bachelor">Bachelor of Computer Engineering</h3>
-          <p>
-            Azad University Central Tehran Branch <span>2016 - 2021</span>
+          <p className="degree-details">
+            Azad University Central Tehran Branch, Tehran, Iran{" "}
+            <span>Sep 2016 – Sep 2021</span>
           </p>
+          <div className="coursework">
+            <h3>Coursework</h3>
+            <ul>
+              <li>Machine Learning for Finance in Python (DataCamp)</li>
+              <li>AWS Cloud Practitioner CLF-C02 (Udemy)</li>
+              <li>Introduction to Model Context Protocol (Anthropic)</li>
+            </ul>
+          </div>
         </div>
       </section>
 
